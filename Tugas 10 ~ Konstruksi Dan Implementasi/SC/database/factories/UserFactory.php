@@ -25,11 +25,14 @@ class UserFactory extends Factory
     public function definition(): array
     {
         return [
-            'name' => fake()->name(),
-            'email' => fake()->unique()->safeEmail(),
-            'email_verified_at' => now(),
-            'password' => static::$password ??= Hash::make('password'),
-            'remember_token' => Str::random(10),
+            // 'name' => fake()->name(),
+            'name' => "Admin Zebua",
+            // 'email' => fake()->unique()->safeEmail(),
+            'email' => "admin@gmail.com",
+            // 'email_verified_at' => now(),
+            'role' => "admin",
+            'password' => static::$password ??= Hash::make('admin@gmail.com'),
+            // 'remember_token' => Str::random(10),
         ];
     }
 
