@@ -1,9 +1,94 @@
-@import 'tailwindcss';
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-inter: "Inter", sans-serif;
+
+    --font-sans:
+        "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+
+    --color-primary: var(--color-blue-600);
+    --color-primary-hover: color-mix(
+        in srgb,
+        var(--color-primary) 80%,
+        transparent
+    );
+
+    --color-background: var(--color-gray-50);
+
+    --color-title: var(--color-slate-600);
+    --color-text: var(--color-slate-600);
+    --color-title-muted: var(--color-slate-50);
+    --color-text-muted: var(--color-slate-200);
+
+    --radius-card: var(--radius-2xl);
+    --radius-button: var(--radius-lg);
+}
+
+@utility my-container {
+    @apply max-w-6xl w-full mx-auto p-5;
+}
+
+@utility button {
+    @apply flex items-center justify-center border border-primary bg-primary text-sm hover:bg-primary-hover! text-title-muted px-4 py-2 gap-3 rounded-button whitespace-nowrap shadow-lg;
+
+    &.second {
+        @apply bg-white text-title hover:text-title-muted;
+    }
+    & svg {
+        @apply w-4 stroke-2 stroke-current fill-none;
+    }
+}
+
+@utility gradient {
+    @apply bg-linear-to-tr from-primary to-primary-hover;
+}
+
+@utility space {
+    @apply p-10;
+}
+
+h1,
+h2,
+h3 {
+    @apply font-semibold text-title;
+}
+
+p,
+table,
+li {
+    @apply text-text text-base mb-4;
+}
+
+h1 {
+    @apply text-center text-4xl sm:text-5xl lg:text-6xl tracking-[0.3px] leading-12 sm:leading-14 lg:leading-17;
+    display: inline-block;
+    transform: perspective(50px) rotateX(2deg);
+}
+
+h2 {
+    @apply text-[20px] sm:text-[22px] lg:text-[24px] mb-6;
+}
+
+h3 {
+    @apply text-[18px] sm:text-[20px] lg:text-[22px] mb-4;
+}
+
+label {
+    @apply text-text/90 mb-2 block text-sm;
+}
+
+input {
+    @apply placeholder:text-text selection:bg-primary selection:text-primary border-text-muted flex h-9 w-full min-w-0 rounded-md border bg-transparent px-3 py-1 shadow-xs transition-[color,box-shadow] disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 text-sm focus:outline-2 focus:outline-primary;
+}
+
+a,
+input,
+button {
+    @apply cursor-pointer;
 }
