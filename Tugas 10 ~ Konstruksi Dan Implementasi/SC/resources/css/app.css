@@ -83,8 +83,11 @@ label {
     @apply text-text/90 mb-2 block text-sm;
 }
 
-input {
-    @apply placeholder:text-text selection:bg-primary selection:text-primary border-text-muted flex h-9 w-full min-w-0 rounded-md border bg-transparent px-3 py-1 shadow-xs transition-[color,box-shadow] disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 text-sm focus:outline-2 focus:outline-primary;
+input, textarea, select {
+    @apply placeholder:text-text selection:bg-primary selection:text-primary border-text-muted flex h-9 w-full min-w-0 rounded-md border bg-transparent px-3 py-1 shadow-xs transition-[color,box-shadow] disabled:pointer-events-none disabled:cursor-not-allowed disabled:bg-text-muted text-sm focus:outline-2 focus:outline-primary;
+}
+textarea {
+    @apply h-20;
 }
 
 a,

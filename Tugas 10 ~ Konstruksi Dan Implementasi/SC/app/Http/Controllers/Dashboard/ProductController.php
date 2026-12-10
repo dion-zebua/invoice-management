@@ -15,10 +15,13 @@ class ProductController extends Controller
      */
     public function index()
     {
+        $user = Auth::user();
+
         return view('pages.dashboard.product.index', [
             'title' => 'Semua Produk',
             'product' => Product::select('name', 'user_id', 'id', 'price', 'unit')
                 ->with('user:id,company')
+                ->when($user->role !== 'admin', fn($query) => $query->where('user_id', $user->id))
                 ->orderByDesc('id')
                 ->limit(5)
                 ->paginate(50)

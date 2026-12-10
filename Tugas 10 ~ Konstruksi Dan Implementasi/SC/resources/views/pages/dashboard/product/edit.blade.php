@@ -10,21 +10,18 @@
 
             <div class="col-span-full">
                 <label>Nama Produk</label>
-                <input type="text" name="name"
-                    value="{{ old('name', $product->name) }}" required>
+                <input type="text" name="name" value="{{ old('name', $product->name) }}" required>
             </div>
 
             <div>
                 <label>Satuan</label>
-                <input type="text" name="unit"
-                    value="{{ old('unit', $product->unit) }}" required>
+                <input type="text" name="unit" value="{{ old('unit', $product->unit) }}" required>
             </div>
 
             <div>
                 <label>Harga</label>
-                <input type="number" name="price"
-                    value="{{ old('price', $product->price) }}"
-                    min="0" step="0.01" required>
+                <input type="number" name="price" value="{{ old('price', $product->price) }}" min="0"
+                    step="0.01" required>
             </div>
 
             <div class="col-span-full">
@@ -36,4 +33,3 @@
     </x-dashboard.box>
 
 </x-dashboard.layout>
-```

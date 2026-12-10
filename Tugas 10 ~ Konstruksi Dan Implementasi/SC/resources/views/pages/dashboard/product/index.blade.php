@@ -16,7 +16,7 @@
                     <tr>
                         <td>{{ $item['name'] ?? '-' }}</td>
                         <td>{{ $item['unit'] ?? '-' }}</td>
-                        <td>{{ formatRupiah($item['price'] ?? '-') }}</td>
+                        <td>{{ formatRupiah($item['price'] ?? 0) }}</td>
                         <td>{{ $item->user->company ?? '-' }}</td>
                         <td class="flex items-center gap-3 *:p-1 *:h-6 *:w-6 *:rounded-sm *:text-title-muted">
                             <a class="bg-yellow-600" href="{{ route('dashboard.product.edit', $item) }}">
