@@ -6,12 +6,14 @@
 
     <div class="space"></div>
 
-    <form action="" method="POST"
+    <form action="{{ route('auth.login.store') }}" method="POST"
         class="my-container max-w-110 shadow rounded-card border-t-8 border-primary p-5 grid! grid-cols-1 gap-y-5">
         @method('POST') @csrf
         <h2 class="mb-0!">Login</h2>
 
         <hr class="border-text-muted ">
+
+        <x-error />
 
         <div class="">
             <label>Email</label>

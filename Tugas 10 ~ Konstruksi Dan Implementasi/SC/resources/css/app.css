@@ -62,7 +62,7 @@ h3 {
 p,
 table,
 li {
-    @apply text-text text-base mb-4;
+    @apply text-base mb-4;
 }
 
 h1 {
@@ -72,11 +72,11 @@ h1 {
 }
 
 h2 {
-    @apply text-[20px] sm:text-[22px] lg:text-[24px] mb-6;
+    @apply text-[20px] sm:text-[22px] lg:text-[24px] mb-6 text-title/95;
 }
 
 h3 {
-    @apply text-[18px] sm:text-[20px] lg:text-[22px] mb-4;
+    @apply text-[18px] sm:text-[20px] lg:text-[22px] mb-4 text-title/90;
 }
 
 label {
@@ -91,4 +91,8 @@ a,
 input,
 button {
     @apply cursor-pointer;
+}
+
+td {
+    @apply max-w-37.5 truncate;
 }

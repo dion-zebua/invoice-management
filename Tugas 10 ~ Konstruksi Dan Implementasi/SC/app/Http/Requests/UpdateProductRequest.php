@@ -2,8 +2,11 @@
 
 namespace App\Http\Requests;
 
+use App\Models\Product;
+use App\Models\User;
 use Illuminate\Contracts\Validation\ValidationRule;
 use Illuminate\Foundation\Http\FormRequest;
+use Illuminate\Support\Facades\Auth;
 
 class UpdateProductRequest extends FormRequest
 {
@@ -12,7 +15,15 @@ class UpdateProductRequest extends FormRequest
      */
     public function authorize(): bool
     {
-        return false;
+
+        /** @var User $user */
+        $user = Auth::user();
+
+        /** @var Product $product */
+        $product = $this->route('product');
+
+        return $user->role === 'admin'
+            || $product->user_id === $user->id;
     }
 
     /**
@@ -23,7 +34,9 @@ class UpdateProductRequest extends FormRequest
     public function rules(): array
     {
         return [
-            //
+            'name'  => ['required', 'string', 'max:255'],
+            'unit'  => ['required', 'string', 'max:50'],
+            'price' => ['required', 'numeric', 'min:0'],
         ];
     }
 }

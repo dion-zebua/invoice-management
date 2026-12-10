@@ -1,7 +1,8 @@
 <?php
 
-namespace App\Http\Controllers;
+namespace App\Http\Controllers\Dashboard;
 
+use App\Http\Controllers\Controller;
 use App\Models\Invoice;
 use App\Http\Requests\StoreInvoiceRequest;
 use App\Http\Requests\UpdateInvoiceRequest;
@@ -13,7 +14,14 @@ class InvoiceController extends Controller
      */
     public function index()
     {
-        //
+        return view('pages.dashboard.invoice.index', [
+            'title' => 'Semua Invoice',
+            'product' => Invoice::select('name', 'user_id', 'id', 'price', 'unit')
+                ->with('user:id,company')
+                ->orderByDesc('id')
+                ->limit(5)
+                ->paginate(50)
+        ]);
     }
 
     /**

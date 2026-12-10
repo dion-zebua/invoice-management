@@ -1,5 +1,5 @@
 <x-landing-page.layout :title="$title">
-    <div class="my-container items-center mt-20 *:rounded-card">
+    <div class="my-container items-center mt-10 xl:mt-20 *:rounded-card">
         <x-gradient>
             <h1 class="max-w-125 text-title-muted! text-6xl font-semibold">Onlinekan Invoice Anda Sekarang!</h1>
             <p class="max-w-150 text-center text-lg! text-text-muted!">Kelola, buat, dan kirim invoice secara online
@@ -10,7 +10,7 @@
             </p>
 
             <div class="flex items-center gap-5">
-                <a href="{{ route('landing-page.login') }}" class="button second hover:bg-white/90! hover:text-title!">
+                <a href="{{ route('auth.login') }}" class="button second hover:bg-white/90! hover:text-title!">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                         <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
                         <polyline points="10 17 15 12 10 7"></polyline>

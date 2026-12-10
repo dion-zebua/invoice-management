@@ -22,7 +22,7 @@
                 </li>
             @endforeach
 
-            <a href="{{ route('landing-page.login') }}" class="button lg:hidden">
+            <a href="{{ route('auth.login') }}" class="button lg:hidden">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                     <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
                     <polyline points="10 17 15 12 10 7"></polyline>
@@ -40,7 +40,7 @@
         </svg>
     </a>
 
-    <a href="{{ route('landing-page.login') }}" class="button hidden! lg:flex!">
+    <a href="{{ route('auth.login') }}" class="button hidden! lg:flex!">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
             <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
             <polyline points="10 17 15 12 10 7"></polyline>

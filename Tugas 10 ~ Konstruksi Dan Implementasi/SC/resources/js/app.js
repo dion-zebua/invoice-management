@@ -4,4 +4,5 @@ const nav = document.querySelector('nav');
 
 menuToggle.addEventListener('click', () => {
     nav.classList.toggle('block!');
+    nav.classList.toggle('lg:hidden!');
 });
