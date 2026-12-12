@@ -1,7 +1,14 @@
-git switch code
+# Buat branch kosong
+git switch --orphan code
 
-git add "Tugas 10 ~ Konstruksi Dan Implementasi/SC"
+# Hapus file dari tracking Git (tidak menghapus file fisik)
+git rm -r --cached .
 
-git commit -m "malas ngoding, paham 🖐"
+# Tambahkan hanya isi folder SC
+git add "Tugas 10 ~ Konstruksi Dan Implementasi/SC/"
 
-git push origin code
+# Commit
+git commit -m "Initial source code"
+
+# Push ke GitHub
+git push -u origin code
