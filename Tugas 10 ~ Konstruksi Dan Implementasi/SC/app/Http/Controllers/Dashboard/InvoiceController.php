@@ -90,7 +90,7 @@ class InvoiceController extends Controller
             // Simpan invoice
             $invoice = Invoice::create([
                 'user_id' => $request->user()->id,
-                'invoice_number' => 'INV-' . now()->format('YmdHis') . '-' . Str::upper(Str::random(6)),
+                'invoice_number' => strtoupper(Str::random(3)) . fake()->numerify('###'),
 
                 'client_name' => $data['client_name'],
                 'client_company' => $data['client_company'] ?? null,

@@ -21,10 +21,14 @@ class DatabaseSeeder extends Seeder
         // User::factory(10)->create();
 
         User::factory()->create([
-            'name' => 'Test User',
+            'name' => 'Admin Test',
             'email' => 'admin@gmail.com',
-            'password' => 'admin@gmail.com',
+            'password' => 'Password123',
+            'role' => "admin",
         ]);
+
+
+
 
 
 
@@ -37,8 +41,18 @@ class DatabaseSeeder extends Seeder
 
         DB::transaction(function () {
 
+            $firstUser = User::factory()->create([
+                'name' => 'User Test',
+                'email' => 'user@gmail.com',
+                'password' => 'Password123',
+                'role' => "user",
+            ]);
+
             // 1. USERS
             $userIds = [];
+
+            $userIds[] = $firstUser->id;
+
 
             for ($i = 1; $i <= 10; $i++) {
 
@@ -144,12 +158,13 @@ class DatabaseSeeder extends Seeder
 
                     // 5. PERHITUNGAN INVOICE
 
-                    // Pajak
-                    $tax = rand(0, 1);
-                    $taxAmount = $tax ? round($subtotal * 0.11) : 0;
-
                     // Diskon maksimal 10% subtotal
                     $discount = rand(0, (int) ($subtotal * 0.10));
+
+                    // Pajak
+                    $tax = rand(0, 1);
+                    $taxAmount = $tax ? round(($subtotal - $discount) * 0.11) : 0;
+
 
                     $grandTotal = $subtotal + $taxAmount - $discount;
 
@@ -177,8 +192,7 @@ class DatabaseSeeder extends Seeder
                     // 6. SIMPAN INVOICE
                     $invoiceId = DB::table('invoices')->insertGetId([
                         'user_id' => $userId,
-                        'invoice_number' => 'INV-' . strtoupper(Str::random(10)),
-
+                        'invoice_number' => strtoupper(Str::random(3)) . fake()->numerify('###'),
                         'client_name' => fake()->name(),
                         'client_company' => fake()->company(),
                         'client_phone' => fake()->numerify('08##########'),

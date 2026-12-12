@@ -52,3 +52,35 @@
 
 
 </x-landing-page.layout>
+
+<div id="demoModal" class="fixed inset-0 flex z-50 items-center justify-center bg-black/80 p-4">
+
+    <div class="w-full max-w-sm rounded-card bg-background p-6 shadow-xl">
+
+        <h2 class="mb-1 text-lg font-bold text-title">
+            Akun Demo
+        </h2>
+
+        <p class="mb-4 text-sm text-text">
+            Gunakan akun berikut untuk login.
+        </p>
+
+        <div class="mb-3 rounded-card border border-blue-200 p-4">
+            <h3 class="mb-2 font-semibold text-blue-600">Admin</h3>
+            <p class="text-sm text-text">Email: admin@gmail.com</p>
+            <p class="text-sm text-text">Password: Password123</p>
+        </div>
+
+        <div class="rounded-card border border-green-200 p-4">
+            <h3 class="mb-2 font-semibold text-green-600">User</h3>
+            <p class="text-sm text-text">Email: user@gmail.com</p>
+            <p class="text-sm text-text">Password: Password123</p>
+        </div>
+
+        <button onclick="document.getElementById('demoModal').remove()"
+            class="mt-5 w-full rounded-button bg-blue-600 py-2.5 font-semibold text-white hover:bg-blue-700">
+            Mengerti
+        </button>
+
+    </div>
+</div>

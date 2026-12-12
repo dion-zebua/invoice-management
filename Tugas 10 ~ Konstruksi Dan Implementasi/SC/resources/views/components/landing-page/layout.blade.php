@@ -19,7 +19,7 @@
 
 </head>
 
-<body class="w-full h-dvh bg-background font-inter">
+<body class="w-full h-dvh bg-background font-inter overflow-x-hidden!">
 
     <x-landing-page.header />
 
