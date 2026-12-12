@@ -4,9 +4,10 @@ use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\LogoutController;
 use App\Http\Controllers\Dashboard\IndexController;
 use App\Http\Controllers\Dashboard\InvoiceController;
-use App\Http\Controllers\Dashboard\InvoiceItemController;
 use App\Http\Controllers\Dashboard\ProductController;
 use App\Http\Controllers\Dashboard\UserController;
+use App\Http\Controllers\InvoiceDownloadController;
+use App\Http\Controllers\InvoicePreviewController;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 
@@ -29,6 +30,18 @@ Route::name('landing-page.')
                 'title' => 'Kebijakan',
             ]);
         })->name('policy');
+
+        Route::get('/kebijakan', function () {
+            return view('pages.landing-page.policy', [
+                'title' => 'Kebijakan',
+            ]);
+        })->name('policy');
+
+        Route::get('/preview/{invoice:invoice_number}', [InvoicePreviewController::class, 'show'])
+            ->name('invoice.preview');
+
+        Route::get('/download/{invoice:invoice_number}', [InvoiceDownloadController::class, 'generate'])
+            ->name('invoice.download');
     });
 
 

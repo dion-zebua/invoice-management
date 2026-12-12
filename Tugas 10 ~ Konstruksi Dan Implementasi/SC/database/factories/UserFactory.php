@@ -24,13 +24,29 @@ class UserFactory extends Factory
      */
     public function definition(): array
     {
+
+        $name = fake()->name();
+
         return [
-            // 'name' => fake()->name(),
-            'name' => "Admin Zebua",
-            // 'email' => fake()->unique()->safeEmail(),
+            'name' => $name,
+            'company' => fake()->company(),
             'email' => fake()->unique()->safeEmail(),
+            'phone' => fake()->numerify('08##########'),
+            'payment_account_name' => $name,
+            'payment_account_holder' => fake()->randomElement([
+                'BCA',
+                'BRI',
+                'BNI',
+                'Mandiri',
+                'BSI',
+            ]),
+            'payment_account_number' => fake()->numerify('############'),
+            // 'name' => fake()->name(),
+            // 'name' => "Admin Zebua",
+            // 'email' => fake()->unique()->safeEmail(),
+            // 'email' => fake()->unique()->safeEmail(),
             // 'email_verified_at' => now(),
-            'role' => "admin",
+            'role' => "user",
             'password' => static::$password ??= Hash::make('admin@gmail.com'),
             // 'remember_token' => Str::random(10),
         ];

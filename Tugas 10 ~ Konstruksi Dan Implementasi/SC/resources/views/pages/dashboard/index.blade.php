@@ -18,6 +18,8 @@
             :url="route('dashboard.invoice.index')" />
     </div>
 
+    @if (auth()->user()->role == 'admin')
+
     <x-dashboard.box>
         <h2>Pengguna Terbaru</h2>
         <x-dashboard.table>
@@ -44,6 +46,7 @@
             </x-dashboard.tbody>
         </x-dashboard.table>
     </x-dashboard.box>
+    @endif
 
 
     <x-dashboard.box>
@@ -61,7 +64,12 @@
             <x-dashboard.tbody>
                 @foreach ($invoice as $item)
                     <tr>
-                        <td>{{ $item['invoice_number'] ?? '-' }}</td>
+                        <td>
+                            <a href="{{ $item['invoice_number'] ? route('landing-page.invoice.preview', $item) : '#!' }}"
+                                class="{{ $item['invoice_number'] ? 'text-primary underline' : '' }}">
+                                {{ $item['invoice_number'] ?? '-' }}
+                            </a>
+                        </td>
                         <td>{{ $item->user->company ?? '-' }}</td>
                         <td>{{ $item['client_company'] ?? '-' }}</td>
                         <td class="flex items-center gap-2">
