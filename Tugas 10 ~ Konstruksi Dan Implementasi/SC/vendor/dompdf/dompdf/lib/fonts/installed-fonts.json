@@ -1,0 +1,22 @@
+{
+    "poppins": {
+        "100_italic": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_100_italic_94101d5cc76e8da67d0b19de1070ce10",
+        "200_italic": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_200_italic_9cb409cb35fd0e357bc353d1831d41b3",
+        "300_italic": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_300_italic_9480f5b5f7ce32558acd98f7246ba513",
+        "italic": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_italic_480e1f539c3db7c8a2b8d3b1c148999a",
+        "500_italic": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_500_italic_184fe5de7c424843e21013032819c80e",
+        "600_italic": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_600_italic_18744d018023f438c70dfc3910401aa7",
+        "bold_italic": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_bold_italic_3c7b58aeec9b1b6166056b8397a9ef14",
+        "800_italic": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_800_italic_7fff9a0147c4263cb8d6bcf55fea142c",
+        "900_italic": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_900_italic_d1fb926a70f2e9b89aceb5b509224651",
+        "100": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_100_c28c284d068fbbd75f1ec59c3cf4832e",
+        "200": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_200_d904d04f46992ad29d3d3465c631b67f",
+        "300": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_300_7bd74212042e2303e96e1e2a59c91153",
+        "normal": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_normal_41eae6f88194706e4cb26de3ac737d8a",
+        "500": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_500_2a496847b9018af565e71324a9cbc097",
+        "600": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_600_154dcc58b1e77916e556017f33cbcd2e",
+        "bold": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_bold_c611dfa86762dbed0a7fd1e3d5f1a36c",
+        "800": "C:\\laragon\\www\\rpl-invoice\\Tugas 10 ~ Konstruksi Dan Implementasi\\SC\\vendor\\dompdf\\dompdf\/lib\/fonts\/poppins_800_9f149437ca2ffb987bc0596e97cba3b4",
+        "900": "poppins_900_e58255c062336e770edc72c8d9d2c424"
+    }
+}

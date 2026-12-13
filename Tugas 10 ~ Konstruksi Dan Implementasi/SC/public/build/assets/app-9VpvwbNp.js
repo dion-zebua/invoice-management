@@ -1,0 +1,1 @@
+var e=document.querySelector(`#menuToggle`),t=document.querySelector(`nav`);e.addEventListener(`click`,()=>{t.classList.toggle(`block!`),t.classList.toggle(`lg:hidden!`)});
